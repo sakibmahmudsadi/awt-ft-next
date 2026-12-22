@@ -1,0 +1,15 @@
+.container {
+    padding: var(--spacing-medium);
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: var(--spacing-medium);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-medium);
+}

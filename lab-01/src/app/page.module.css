@@ -1,0 +1,31 @@
+.container {
+    padding: var(--spacing-medium);
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.tagline {
+    color: var(--color-muted);
+    margin-bottom: var(--spacing-medium);
+}
+
+.stats {
+    display: flex;
+    gap: var(--spacing-medium);
+}
+
+.stat {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: var(--spacing-medium);
+    text-align: center;
+}
+
+.number {
+    font-size: var(--font-size-title);
+    font-weight: bold;
+    color: var(--color-primary);
+}
